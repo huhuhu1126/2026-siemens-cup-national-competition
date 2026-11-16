@@ -1,0 +1,42 @@
+# ===== Keil MDK 编译产物目录（匹配任意层级） =====
+Objects/
+Listings/
+build/
+RTE/
+
+# ===== Keil 每台电脑/每用户界面状态（自动生成） =====
+*.uvguix.*
+*.uvoptx.bak
+*.bak
+
+# ===== EIDE 构建日志与本地上下文（保留 eide.yml 工程配置） =====
+.eide/log
+.eide.usr.ctx.json
+
+# ===== 编辑器本地配置 =====
+.vscode/launch.json
+
+# ===== Keil 编译中间文件（对应项目内 keilkilll.bat 清理项） =====
+*.o
+*.crf
+*.d
+*.axf
+*.lst
+*.lnp
+*.dep
+*.iex
+*.htm
+*.sct
+*.map
+*.obj
+*.plg
+*.rpt
+*.tmp
+*.__i
+*.tra
+*.ddk
+*.edk
+*.mpf
+*.mpj
+*.omf
+JLinkLog.txt
