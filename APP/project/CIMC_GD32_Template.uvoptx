@@ -182,7 +182,7 @@
           <SizeOfObject>0</SizeOfObject>
           <BreakByAccess>0</BreakByAccess>
           <BreakIfRCount>1</BreakIfRCount>
-          <Filename>E:\妗岄潰\2026812995_code\APP\Driver\Modbus\portserial.c</Filename>
+          <Filename>E:\妗岄潰\code\APP\Driver\Modbus\portserial.c</Filename>
           <ExecCommand></ExecCommand>
           <Expression>\\CIMC_GD32_Template\../Driver/Modbus/portserial.c\128</Expression>
         </Bp>

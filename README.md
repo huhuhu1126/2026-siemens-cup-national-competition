@@ -81,11 +81,10 @@ mindmap
 
 | 文档 | 内容 |
 | --- | --- |
-| `APP/intro.txt` | 队伍编号与开发环境说明 |
+| `APP/intro.txt` | 开发环境说明 |
 | `APP/Docs/` | 原理图与固件库资料 |
 
 ## 补充说明
 
-- 队伍编号：**2026812995**
 - PACK：CMSIS 5.8.0、GigaDevice `GD32F4xx_DFP`、`GorgonMeducer.perf_counter 2.3.3`
 - 仓库仅包含源码，`Objects/`、`Listings/` 等编译产物已通过 `.gitignore` 排除。

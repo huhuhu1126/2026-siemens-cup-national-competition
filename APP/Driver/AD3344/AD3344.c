@@ -235,7 +235,7 @@ uint32_t AD3344_SelfTest(void)
 
     printf("\r\n");
     printf("========================================\r\n");
-    printf("  GD30AD3344 Self-Test  (team 2026812995)\r\n");
+    printf("  GD30AD3344 Self-Test  \r\n");
     printf("========================================\r\n");
     printf("[INFO] SPI0: SCK=PA5 MISO=PA6 MOSI=PA7 CS=PA4\r\n");
     printf("[INFO] SelfTest PGA=+-%.3fV DR=100SPS LSB=%.2fuV\r\n",

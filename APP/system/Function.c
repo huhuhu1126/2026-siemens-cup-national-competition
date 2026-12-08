@@ -9,7 +9,7 @@
 
 /************************* ∫Í∂®“Â *************************/
 
-#define TEAM_ID_STR     "2026812995"
+#define TEAM_ID_STR     ""
 #define FW_VERSION_STR  "V01.04"
 #define APP_BASE_ADDR   0x08011000U
 #define APP_SIZE_BYTES  0x0006F000U

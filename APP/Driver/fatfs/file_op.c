@@ -171,7 +171,7 @@ uint8_t FileOp_AppendLine(const char *filename, const char *line)
 
 uint8_t FileOp_Test(void)
 {
-    if (!FileOp_AppendLine("TEST.TXT", "hello TF card, team=2026812995\r\n"))
+    if (!FileOp_AppendLine("TEST.TXT", "hello TF card, team=\r\n"))
     {
         printf("[TF] write line1 FAIL\r\n");
         return 0;

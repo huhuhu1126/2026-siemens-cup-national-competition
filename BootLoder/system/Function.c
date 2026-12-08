@@ -12,7 +12,7 @@
 #include "Function.h"
 
 /************************* 宏定义 *************************/
-#define TEAM_ID_STR     "2026812995"
+#define TEAM_ID_STR     ""
 #define APP_START_ADDR  0x08011000
 
 #define RCU_MODIFY_4(__delay)   do{                                     \
@@ -170,7 +170,7 @@ void System_Init(void)
         BootFlag_Clear();
     }
 
-    olde_printf(0, 0, "2026812995");
+    olde_printf(0, 0, "");
     olde_printf(0, 16, "Bootloader");
     OLED_Refresh();
 }
@@ -186,7 +186,7 @@ void UsrFunction(void)
         while (1)
         {
             Protocol_Task();
-            olde_printf(0, 0, "2026812995");
+            olde_printf(0, 0, "");
             olde_printf(0, 16, "Bootloader");
             OLED_Refresh();
             delay_1ms(10);
@@ -196,7 +196,7 @@ void UsrFunction(void)
     /* 普通上电：Bootloader 等待 10s，任何命令都不能打断，随后跳转 APP。 */
     while (tick < 10000)
     {
-        olde_printf(0, 0, "2026812995");
+        olde_printf(0, 0, "");
         olde_printf(0, 16, "Bootloader");
         OLED_Refresh();
         delay_1ms(1);

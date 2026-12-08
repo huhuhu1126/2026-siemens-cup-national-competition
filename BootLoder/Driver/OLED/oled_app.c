@@ -17,7 +17,7 @@ void olde_printf(uint8_t x, uint8_t y, const char *format, ...)
 
 void oled_proc(void)
 {
-	olde_printf(0,0,"2026812995");
+	olde_printf(0,0,"");
 	olde_printf(0,16,"IDLE");
 	//olde_printf(0,16,"ADC_Value=%.2f",3.3f*((float)adc_value / 4095));
 	OLED_Refresh();

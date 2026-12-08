@@ -27,7 +27,7 @@ void APP_EnterDeepSleep10s_RTC(void)
     APP_SetState(APP_STATE_IDLE);
 
     OLED_Clear();
-    olde_printf(0, 0, "2026812995");
+    olde_printf(0, 0, "");
     olde_printf(0, 16, "IDLE       ");
     OLED_Refresh();
 
@@ -101,7 +101,7 @@ void APP_EnterDeepSleep10s_RTC(void)
     // OLED显示当前时间
     rtc_current_time_get(&rtc_now); // 唤醒后读取当前时间
     OLED_Clear();
-    olde_printf(0, 0, "2026812995");
+    olde_printf(0, 0, "");
     OLED_Refresh();
 
     printf_485((uint8_t *)"instrument wakeup\r\n");
